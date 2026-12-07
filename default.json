@@ -13,6 +13,7 @@
     "dependencies"
   ],
   "semanticCommits": "disabled",
+  "platformAutomerge": false,
   "packageRules": [
     {
       "description": "Disable major and replacement upgrades for release branches",
